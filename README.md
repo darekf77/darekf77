@@ -24,6 +24,15 @@ Already > 100k lines of my open-source code.
 [Github project board](https://github.com/users/darekf77/projects/18)
 <!-- [![Watch the video](https://img.youtube.com/vi/VIDEO_ID/0.jpg)](https://www.youtube.com/watch?v=VIDEO_ID) -->
 
+Taon AI Update November 2026 video:<br>
+<a href="https://youtu.be/BBsV0uUahqk">
+  <img
+    src="https://img.youtube.com/vi/BBsV0uUahqk/maxresdefault.jpg"
+    alt="Watch the video"
+    height="250"
+  />
+</a>
+
 Taon Cloudflare Update August 2026 video:<br>
 <a href="https://youtu.be/w7IypSkrVPw">
   <img
