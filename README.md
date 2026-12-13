@@ -10,6 +10,7 @@ https://superuser.com/users/469101/dariusz-filipiak
 
 My blog posts:
 - [Medium](https://medium.com/@darekf77)
+- [Dev.to](https://dev.to/darekf77)
 - [(Old) RxJs Quick Introduction With Examples For Beginner Level Angular Developers](https://web.archive.org/web/20230329031539/https://codete.com/blog/rx-js-quick-introduction-with-examples-for-beginner-level-angular-developers)
 - [(Old) NgRx Quick Introduction](https://web.archive.org/web/20230329031539/https://codete.com/blog/ngrx-quick-introduction)
 
