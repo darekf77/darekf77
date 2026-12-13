@@ -66,6 +66,18 @@ Angular vs React/Solid:<br>
 <!-- [![Watch the video](https://img.youtube.com/vi/_e3dHpNHpdg/maxresdefault.jpg)](https://youtu.be/_e3dHpNHpdg) -->
 
 
+
+Taon.dev — 8 Reasons to Invest | Let's Win the AI Software War Together: <br> 
+<a href="https://youtu.be/RL7unCAl9oY">
+  <img
+    src="https://img.youtube.com/vi/RL7unCAl9oY/maxresdefault.jpg"
+    alt="Watch the video"
+    height="250"
+  />
+</a>
+
+
+
   
 - https://darekf77.github.io/application-quiz (Angular, NgRx, NgRx Router, TypeOrm sql.js backend in browser)
 - https://darekf77.github.io/static-columns
